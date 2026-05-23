@@ -17,6 +17,18 @@ Omdat het deze voordelen heeft:
 - Makkelijk om te updaten en de applicatie te schalen
 
 
+## Historische context en huidige toepassingen
+Docker was aangekondigd in 2013 , door bedrijf Docker . Technologie van containers was al een tijdtje beschikbaar op Linux , maar Docker heeft het veel eenvoudiger en toegankelijker voor alle developers. 
+
+Docker wordt nu vaak gebruikt in:
+- Web Development
+- DevOps
+- Cloud Engineering
+- Creatie van Micro Servers
+- CI/CD proccesen 
+- Het wordt ook gebruik op platformen zoals: Microsoft Azure , Amazon Web Services 
+
+
 # Installatie-instructies (adhv eigen screenshots)
 ## Stap-voor-stap handleiding voor de installatie van Docker
 
