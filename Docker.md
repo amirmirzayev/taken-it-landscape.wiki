@@ -8,4 +8,17 @@ In een container kunnen we de applicatie inpakken samen met alle packages,settin
 Door die verpakking kan de applicatie overal hetzelfde runnen op elke computer of een server.
 
 ## Waarom gebruiken mensen Docker? 
-Omdat het blablabla
+Omdat het deze voordelen heeft:
+- Snelle unpackaging van apps
+- De applicatie is overal hetzelfde aan het runnen op alle devices
+- Handig voor opdrachten met meerdere mensen
+- Elke applicatie is geisolleerd (vb. 1ste app gebruikt python 2 , en 2de app gebruikt python 3, zonder Docker gaan er problemen komen, omdat je op een systeem alleen 1 python versie kan hebben. Met Docker kan jij beide apps runnen met hun eigen containers)
+- Voordeliger dan apparte VirtualMachine te hebben per applicatie. 
+- Makkelijk om te updaten en de applicatie te schalen
+
+
+# Installatie-instructies (adhv eigen screenshots)
+## Stap-voor-stap handleiding voor de installatie van Docker
+
+
+# Basiscommando’s (adhv eigen terminal)
