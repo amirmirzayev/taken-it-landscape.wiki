@@ -42,6 +42,7 @@ Linux
 
 
 3. Open de bestand
+<img width="744" height="500" alt="2" src="https://github.com/user-attachments/assets/134757cf-623d-428f-a3a4-55db3a946fa1" />
 
 
 Sleep de bestand naar applicaties
