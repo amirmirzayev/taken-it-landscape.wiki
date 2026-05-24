@@ -31,9 +31,9 @@ Docker wordt nu vaak gebruikt in:
 
 # Installatie-instructies (adhv eigen screenshots)
 
-1. Ga naar deze link: https://www.docker.com/products/docker-desktop/
+### 1. Ga naar deze link: https://www.docker.com/products/docker-desktop/
 
-2. Download de versie die bij jouw os-systeem past. (voor mij is dat mac silicon)
+### 2. Download de versie die bij jouw os-systeem past. (voor mij is dat mac silicon)
 Windows
 macOS
 Linux
@@ -41,19 +41,31 @@ Linux
 
 
 
-3. Open de bestand
+
+### 3. Open de bestand
 <img width="744" height="500" alt="2" src="https://github.com/user-attachments/assets/134757cf-623d-428f-a3a4-55db3a946fa1" />
 
 
-Sleep de bestand naar applicaties
 
-Druk open(vertrouwen)
+### 4. Sleep de bestand naar applicaties
+<img width="744" height="500" alt="3" src="https://github.com/user-attachments/assets/2b07aa6d-7e6d-4211-959a-bc0402322dc3" />
 
-Dan doe de LaunchPad Open
 
-Zoek naar Docker
+### 5. Wacht tot het Applicatie wordt geinstalleerd
+<img width="744" height="500" alt="4" src="https://github.com/user-attachments/assets/8570166a-a9ef-4b88-abe6-115ba50e9987" />
 
-Druk op Docker
+
+
+### 6. Dan doe de LaunchPad Open
+<img width="744" height="500" alt="5" src="https://github.com/user-attachments/assets/7b354d0d-e893-427a-b222-9869e48858ea" />
+
+
+### 7. Zoek naar Docker
+<img width="744" height="500" alt="6" src="https://github.com/user-attachments/assets/0c9d0b4e-78ab-428a-8b1f-bb5187a477c7" />
+
+
+
+### 8. Druk op Docker
 
 En voila! Docker is installed.
 
