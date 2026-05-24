@@ -103,3 +103,7 @@ docker --version
 docker run
 
 
+# Dockerfile
+
+## Wat is een Dockerfile ?
+
