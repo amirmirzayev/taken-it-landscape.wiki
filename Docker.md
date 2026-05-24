@@ -31,6 +31,8 @@ Docker wordt nu vaak gebruikt in:
 
 # Installatie-instructies (adhv eigen screenshots)
 
+## Stap-voor-stap handleiding voor de installatie van Docker
+
 ### 1. Ga naar deze link: https://www.docker.com/products/docker-desktop/
 
 ### 2. Download de versie die bij jouw os-systeem past. (voor mij is dat mac silicon) - Windows - macOS - Linux
@@ -72,7 +74,7 @@ Docker wordt nu vaak gebruikt in:
 <img width="744" height="500" alt="9" src="https://github.com/user-attachments/assets/21c13c6a-d264-49d6-89a7-c8c36fdda16c" />
 
 
-## Stap-voor-stap handleiding voor de installatie van Docker
+
 
 
 # Basiscommando’s (adhv eigen terminal)
