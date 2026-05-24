@@ -60,7 +60,7 @@ https://youtu.be/5m2V8yIb-Ck
 
 
 
-### 6. Dan doe de LaunchPad Open
+### 6. Dan doe de launchpad open
 <img width="744" height="500" alt="5" src="https://github.com/user-attachments/assets/7b354d0d-e893-427a-b222-9869e48858ea" />
 
 
