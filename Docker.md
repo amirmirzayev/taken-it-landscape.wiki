@@ -79,21 +79,27 @@ https://youtu.be/5m2V8yIb-Ck
 
 # Basiscommando’s (adhv eigen terminal)
 
-1. Versie van Docker nakekijken
+### 1. Versie van Docker nakekijken
 docker --version
 
 <img width="469" height="91" alt="Screenshot 2026-05-24 at 17 10 07" src="https://github.com/user-attachments/assets/75f1adfb-2d5f-4da2-a096-1056a5555442" />
 
 
-2. Nakekijken welke containers active zijn
-docker ps
+### 2. Nakekijken welke containers active zijn
+
+**docker ps**
+
 <img width="469" height="91" alt="Screenshot 2026-05-24 at 17 16 59" src="https://github.com/user-attachments/assets/291dc694-9741-4a44-a5aa-d9ee5c95cf15" />
 
-docker ps -a
+
+**docker ps -a**
 
 "-a" laat zien alle containers zelfs die NIET actief zijn. 
 
 <img width="537" height="70" alt="Screenshot 2026-05-24 at 17 19 06" src="https://github.com/user-attachments/assets/28f7b5ff-541f-4db5-91a5-1db3777a8543" />
 
+
+### 3. Maak een afbeelding op basis van een afbeelding en voer deze vervolgens uit
+docker run
 
 
