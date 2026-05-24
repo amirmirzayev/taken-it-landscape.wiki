@@ -33,10 +33,9 @@ Docker wordt nu vaak gebruikt in:
 
 ### 1. Ga naar deze link: https://www.docker.com/products/docker-desktop/
 
-### 2. Download de versie die bij jouw os-systeem past. (voor mij is dat mac silicon)
-Windows
-macOS
-Linux
+### 2. Download de versie die bij jouw os-systeem past. (voor mij is dat mac silicon) - Windows - macOS - Linux
+
+
 <img width="744" height="500" alt="1" src="https://github.com/user-attachments/assets/5f1db8fb-ffdf-4400-a277-08fdce51dd10" />
 
 
@@ -65,9 +64,12 @@ Linux
 
 
 
-### 8. Druk op Docker
+### 8. Druk op Docker en druk op vertrouwen(open)
+<img width="744" height="500" alt="7" src="https://github.com/user-attachments/assets/1213f179-ab2c-409a-8b44-425eea71e209" />
 
-En voila! Docker is installed.
+
+### En voila! Docker is installed.
+<img width="744" height="500" alt="9" src="https://github.com/user-attachments/assets/21c13c6a-d264-49d6-89a7-c8c36fdda16c" />
 
 
 ## Stap-voor-stap handleiding voor de installatie van Docker
