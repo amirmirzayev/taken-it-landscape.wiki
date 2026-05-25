@@ -38,4 +38,5 @@ Ongeveer 40% van alle websites op het internet draaien op WordPress, dus de kans
 - Moet nog bewerken en opladen
 
 # Screenshot van het eindresultaat.
+<img width="1000" height="4278" alt="volledige pagina cv" src="https://github.com/user-attachments/assets/11941123-4d03-4f3a-a00d-8cbd51c7eccc" />
 
