@@ -111,4 +111,23 @@ docker run
 Een Dockerfile -- is een gewoon tekstbestand met instructies om automatisch een Docker image te bouwen. Je schrijft stap voor stap op wat er in de image moet zitten, en Docker volgt deze stappen om de image aan te maken.
 In plaats van elke keer handmatig een container in te stellen, schrijf je 1 keer een Dockerfile en kan je daarmee altijd dezelfde image opbouwen. Heel handig voor opdrachten met meerdere mensen, omdat iedereen exact dezelfde setup heeft.
 
+## !!!!!Voorbeeld van een Dockerfile(Nog moet maken)!!!!!
+
+
+
+# Docker Compose
+## Wat is Docker Compose?
+Docker Compose -- is een tool om meerdere containers tegelijk te beheren met 1 bestand. In plaats van elke container apart op te starten met lange docker run commando's, schrijf je alles in een YAML bestand (docker-compose.yml) en start jij alles op met 1 commando.
+Dit wordt gebruikt voor projecten waar meerdere services samenwerken. Bijvoorbeeld een website die een database nodig heeft -- dat zijn al 2 containers die met elkaar moeten praten. Met Docker Compose regel je die hele setup in 1 keer.
+
+## Waarom Docker Compose gebruiken?
+- Alle containers staan in 1 bestand, makkelijk te overzien
+- Met 1 commando (docker compose up) start je alles op
+- De containers kunnen automatisch met elkaar communiceren
+- Heel handig voor opdrachten met meerdere mensen, iedereen heeft dezelfde setup
+- Makkelijk om je hele project te stoppen of opnieuw te bouwen
+
+
+
+## !!!!!Voorbeeld van een DockerCompose(Nog moet maken)!!!!!
 
