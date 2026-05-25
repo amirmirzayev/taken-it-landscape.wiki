@@ -103,7 +103,12 @@ docker --version
 docker run
 
 
+
 # Dockerfile
 
-## Wat is een Dockerfile ?
+## Wat is een Dockerfile?
+
+Een Dockerfile -- is een gewoon tekstbestand met instructies om automatisch een Docker image te bouwen. Je schrijft stap voor stap op wat er in de image moet zitten, en Docker volgt deze stappen om de image aan te maken.
+In plaats van elke keer handmatig een container in te stellen, schrijf je 1 keer een Dockerfile en kan je daarmee altijd dezelfde image opbouwen. Heel handig voor opdrachten met meerdere mensen, omdat iedereen exact dezelfde setup heeft.
+
 
