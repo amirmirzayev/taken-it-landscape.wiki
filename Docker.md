@@ -124,7 +124,7 @@ Dit wordt gebruikt voor projecten waar meerdere services samenwerken. Bijvoorbee
 - Alle containers staan in 1 bestand, makkelijk te overzien
 - Met 1 commando (docker compose up) start je alles op
 - De containers kunnen automatisch met elkaar communiceren
-- Heel handig voor opdrachten met meerdere mensen, iedereen heeft dezelfde setup
+- Heel handig voor opdrachten met meerdere mense iedereen heeft dezelfde setup
 - Makkelijk om je hele project te stoppen of opnieuw te bouwen
 
 
