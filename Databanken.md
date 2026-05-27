@@ -25,7 +25,7 @@ IoT en sensoren — apparaten zoals temperatuursensoren sturen constant data doo
 ### Stappenplan:
 1. Zorg dat Docker Desktop is geïnstalleerd en draait op je computer.
 2. Maak een nieuwe map aan voor je project, bv. Mongo-Db, en open deze in je terminal.
-3. Maak een bestand aan met de naam docker-compose.yml en plak de configuratie erin (zie hieronder).
+3. Maak een bestand aan met de naam docker-compose.yml en plak de configuratie erin ([kopiër van hier](https://docs.google.com/document/d/1BuITGU5DpiQ4nEYHcLL8iGbHr-on3P6tO1A1HriFzQ0/edit?usp=sharing)).
 4. Open de terminal in die map en voer docker compose up -d uit. Docker downloadt nu de MongoDB image en start de container.
 5. Controleer of alles draait met docker ps. Je zou de mongodb container moeten zien met status "Up".
 
