@@ -42,5 +42,9 @@ IoT en sensoren — apparaten zoals temperatuursensoren sturen constant data doo
 
 
 # Beheer
-## Uitleg van basisbeheersacties zoals het maken van back-ups, schaalbaarheid, ...
+## Uitleg van basisbeheersacties zoals het maken van back-ups
+### Het is belangrijk om back-ups te maken van je data. Zo doe je dat:
+
 ## Gebruik van docker volumes voor persistente opslag
+Een van de belangrijkste dingen bij Docker is: als je een container verwijdert,
+ is normaal gezien alle data weg. Maar wij gebruiken "mongodb_data" waardoor de data bewaard blijft.
