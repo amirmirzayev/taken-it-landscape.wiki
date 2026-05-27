@@ -40,11 +40,11 @@ IoT en sensoren — apparaten zoals temperatuursensoren sturen constant data doo
 [Video Tutorial](https://youtu.be/HWSIymGMC48) - (Cmd+klik om in nieuw tabblad te openen)
 
 ### Stappenplan:
-1.
-2.
-3.
-4.
-5.
+1. Mongo Express zit al in onze docker-compose.yml, dus die wordt automatisch mee opgestart samen met MongoDB.
+2. Start alles op met docker compose up -d in je terminal.
+3. Wacht een 15-tal seconden tot beide containers volledig zijn opgestart.
+4. Open je browser en ga naar http://localhost:8081.
+5. Log in met gebruikersnaam admin en wachtwoord admin123. Je ziet nu het overzicht van al je databases.
 
 
 # Beheer
