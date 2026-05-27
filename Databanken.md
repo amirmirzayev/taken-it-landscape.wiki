@@ -1,5 +1,5 @@
 # Inleiding tot MongoDB 
-<a href="https://youtu.be/0yMB1s6O4hA" target="_blank">Video Tutorial</a>
+
 ## Wat is MongoDB?
 MongoDB is een NoSQL database die gegevens opslaat in JSON-achtige documenten (BSON-formaat), in plaats van in de traditionele tabellen en rijen zoals bij SQL databases. Dit maakt MongoDB heel flexibel: elk document in een collectie kan een andere structuur hebben, zonder dat je vooraf een vast schema hoeft te geven.
 
@@ -21,11 +21,11 @@ IoT en sensoren — apparaten zoals temperatuursensoren sturen constant data doo
 # Installatie (met eigen screenshots!)
 
 ## Gedetailleerde instructies voor het starten van een MongoDB container met docker
-[Video Tutorial](https://youtu.be/0yMB1s6O4hA)
+[Video Tutorial](https://youtu.be/0yMB1s6O4hA) - (Cmd+klik om in nieuw tabblad te openen)
 ### Stappenplan:
 1. Zorg dat Docker Desktop is geïnstalleerd en draait op je computer.
 2. Maak een nieuwe map aan voor je project, bv. Mongo-Db, en open deze in je terminal.
-3. Maak een bestand aan met de naam docker-compose.yml en plak de configuratie erin ([kopiër van hier](https://docs.google.com/document/d/1BuITGU5DpiQ4nEYHcLL8iGbHr-on3P6tO1A1HriFzQ0/edit?usp=sharing)).
+3. Maak een bestand aan met de naam docker-compose.yml en plak de configuratie erin ([kopiër van hier](https://docs.google.com/document/d/1BuITGU5DpiQ4nEYHcLL8iGbHr-on3P6tO1A1HriFzQ0/edit?usp=sharing)) - (Cmd+klik om in nieuw tabblad te openen).
 4. Open de terminal in die map en voer docker compose up -d uit. Docker downloadt nu de MongoDB image en start de container.
 5. Controleer of alles draait met docker ps. Je zou de mongodb container moeten zien met status "Up".
 
@@ -37,7 +37,7 @@ IoT en sensoren — apparaten zoals temperatuursensoren sturen constant data doo
 
 
 ## Bijkomendse installatie van een beheerssoftware met behulp van docker (+ het gebruik ervan)
-[Video Tutorial](https://youtu.be/HWSIymGMC48)
+[Video Tutorial](https://youtu.be/HWSIymGMC48) - (Cmd+klik om in nieuw tabblad te openen)
 
 ### Stappenplan:
 1.
