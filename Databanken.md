@@ -1,5 +1,5 @@
-# Inleiding tot MongoDB
----
+# Inleiding tot MongoDB 
+
 ## Wat is MongoDB?
 MongoDB is een NoSQL database die gegevens opslaat in JSON-achtige documenten (BSON-formaat), in plaats van in de traditionele tabellen en rijen zoals bij SQL databases. Dit maakt MongoDB heel flexibel: elk document in een collectie kan een andere structuur hebben, zonder dat je vooraf een vast schema hoeft te geven.
 
