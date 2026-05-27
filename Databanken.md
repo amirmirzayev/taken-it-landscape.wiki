@@ -3,6 +3,8 @@
 ## Wat is MongoDB?
 MongoDB is een NoSQL database die gegevens opslaat in JSON-achtige documenten (BSON-formaat), in plaats van in de traditionele tabellen en rijen zoals bij SQL databases. Dit maakt MongoDB heel flexibel: elk document in een collectie kan een andere structuur hebben, zonder dat je vooraf een vast schema hoeft te geven.
 
+
+
 ## Praktische toepassingen van MongoDB
 
 MongoDB wordt in veel verschillende projecten gebruikt. Een paar voorbeelden:
@@ -21,11 +23,14 @@ IoT en sensoren — apparaten zoals temperatuursensoren sturen constant data doo
 ## Gedetailleerde instructies voor het starten van een MongoDB container met docker
 [Video Tutorial](https://youtu.be/0yMB1s6O4hA)
 ### Stappenplan:
-1.
-2.
-3.
-4.
-5.
+1. Zorg dat Docker Desktop is geïnstalleerd en draait op je computer.
+2. Maak een nieuwe map aan voor je project, bv. Mongo-Db, en open deze in je terminal.
+3. Maak een bestand aan met de naam docker-compose.yml en plak de configuratie erin (zie hieronder).
+4. Open de terminal in die map en voer docker compose up -d uit. Docker downloadt nu de MongoDB image en start de container.
+5. Controleer of alles draait met docker ps. Je zou de mongodb container moeten zien met status "Up".
+
+
+
 
 ## Voorbeelden van docker commando's voor het beheren van een MongoDB container
 
