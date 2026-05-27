@@ -31,8 +31,9 @@ Docker wordt nu vaak gebruikt in:
 
 # Installatie-instructies (adhv eigen screenshots)
 
-## Stap-voor-stap handleiding voor de installatie van Docker(met video)
-https://youtu.be/5m2V8yIb-Ck
+[Video: Stap-voor-stap handleiding voor de installatie van Docker](https://youtu.be/5m2V8yIb-Ck)
+
+
 
 ## Stap-voor-stap handleiding voor de installatie van Docker(met screenshots)
 
