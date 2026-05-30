@@ -29,10 +29,10 @@ In het begin was WordPress gemaakt voor blogs. Maar nu mensen gebruiken het voor
  
 +40% van alle websites op het internet zitten op WordPress. 
 
-# Opstart-instructies (met eigen screenshots)
-- moet ik da doen als ik een video heb|?
-## Stap-voor-stap handleiding (met video)
-- moet nog bewerken en opladen
+# Opstart-instructies
+[Opstart-instructie](https://youtu.be/4Me4yW8xE3c)
+## Stap-voor-stap handleiding 
+
 
 # Screenshot van het eindresultaat.
 <img width="1000" height="4278" alt="volledige pagina cv" src="https://github.com/user-attachments/assets/11941123-4d03-4f3a-a00d-8cbd51c7eccc" />
