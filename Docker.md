@@ -138,25 +138,21 @@ Voorbeeld:
 
 **docker images**
 
+<img width="703" height="172" alt="image" src="https://github.com/user-attachments/assets/0b8d87e4-57dc-458f-9dbd-f0a47dc1c483" />
+
+
+
 Laat een lijst zien van alle Docker images die op jouw systeem staan. Een image is als een blauwdruk, en een container is een draaiende kopie van die blauwdruk. Je ziet de naam, tag (versie), ID, wanneer die aangemaakt is, en de grootte.
 
 
-### 7. Binnenkomen in een draaiende container
 
-**docker exec -it container-naam bash**
+### 6. Logs bekijken van een container
 
-Opent een terminal sessie binnen een draaiende container. Zo kan je rondkijken in de bestanden van de container of commando's uitvoeren alsof je "in" de container zit.
+**docker logs containerID**
 
-- "-i" : houdt de input open (interactive)
-- "-t" : geeft je een echte terminal
-
-Voorbeeld:
-"docker exec -it mijn-website bash"
+<img width="1412" height="573" alt="image" src="https://github.com/user-attachments/assets/9f8be6c4-3c31-4db2-84e0-42f997a7887a" />
 
 
-### 8. Logs bekijken van een container
-
-**docker logs container-naam**
 
 Laat de logs (uitvoer) van een container zien. Heel handig als er iets fout gaat en je wilt weten wat er gebeurd is.
 
@@ -175,7 +171,43 @@ Voorbeeld:
 Een Dockerfile is een gewoon tekstbestand met instructies om automatisch een Docker image te bouwen. Je schrijft stap voor stap op wat er in de image moet zitten, en Docker volgt deze stappen om de image aan te maken.
 In plaats van elke keer handmatig een container in te stellen, schrijf je 1 keer een Dockerfile en kan je daarmee altijd dezelfde image opbouwen. Heel handig voor opdrachten met meerdere mensen, omdat iedereen exact dezelfde setup heeft.
 
-## Voorbeeld van een Dockerfile(Nog moet maken)
+## Voorbeeld van een Dockerfile
+Dit is een dockerfile dat we hadden gekregen van bachelor voor onze front-end project. 
+
+<img width="1728" height="1117" alt="Screenshot 2026-05-31 at 13 42 37" src="https://github.com/user-attachments/assets/d2dbf7f6-954f-42d1-91ce-0ed326ac01a2" />
+
+### Deel 1:
+
+Hier in zien we:<br>
+**Code: FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS base**<br>
+Uitleg: Start met een .NET 9 runtime image. Dit is de basis waar de app straks op draait. <br>
+"AS base" geeft deze stap een naam zodat we er later naar kunnen terugkeren.<br>
+
+**Code: WORKDIR /app**<br>
+Uitleg: Zet de werkmap op "/app". Alle volgende commando's gebeuren vanuit deze map.<br>
+
+
+**EXPOSE 8080**<br>
+Uitleg: Laat zien dat de app poort 8080 gebruikt. Dit is informatief, de poort opent niet automatisch.<br>
+
+
+### Deel 2: <br>
+De app bouwen<br>
+"FROM ... AS build" : gebruikt de .NET SDK om code te compileren<br>
+"ARG BUILD_CONFIGURATION=Release" : bouwt in release mode<br>
+"COPY BackEnd.csproj" : kopieert eerst alleen het projectbestand<br>
+"RUN dotnet restore" : download packages<br>
+"COPY . ." : kopieert de rest van de code<br>
+"RUN dotnet build" : bouwt het project<br>
+
+
+
+### Deel 3: Klaarzetten voor productie<br>
+"FROM build AS publish" : gaat verder vanaf de build stap<br>
+"RUN dotnet publish" : maakt een lichte versie van de app klaar om te draaien<br>
+
+
+### Deel 4: Finale Container
 
 
 
