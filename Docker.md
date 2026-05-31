@@ -105,24 +105,10 @@ De optie "-a" laat alle containers zien, ook die gestopt zijn. Zonder "-a" zie j
 <img width="537" height="70" alt="Screenshot 2026-05-24 at 17 19 06" src="https://github.com/user-attachments/assets/28f7b5ff-541f-4db5-91a5-1db3777a8543" />
 
 
-### 3. Een container starten vanuit een image
-
-**docker run [opties] image-naam**
-
-Dit commando downloadt een image (als je die nog niet hebt) en start er een container van. Dit is het commando dat je het meeste gaat gebruiken.
-
-Veelgebruikte opties:
-- "-d" : draait de container op de achtergrond (detached mode), zodat je terminal vrij blijft
-- "-p 8080:80" : koppelt poort 8080 op jouw computer aan poort 80 in de container. Zo kan jij via localhost:8080 bij de app
-- "--name mijn-container" : geeft de container een naam die jij kiest, in plaats van een willekeurige naam
-- "-e VARIABELE=waarde" : stelt een environment variabele in voor de container
-
-Voorbeeld:
-"docker run -d -p 8080:80 --name mijn-website nginx"
-Dit start een nginx webserver op de achtergrond, bereikbaar op localhost:8080.
 
 
-### 4. Een container stoppen
+
+### 3. Een container stoppen
 
 **docker stop container-naam**
 
@@ -131,12 +117,12 @@ Stopt een draaiende container. Je kan de container-naam of het container-ID gebr
 Voorbeeld:
 "docker stop container-id"
 
-<img width="1920" height="1117" alt="image" src="https://github.com/user-attachments/assets/aa49a956-f1ae-49ce-a6b9-9f82d48f4db6" />
+<img width="1700" height="1117" alt="image" src="https://github.com/user-attachments/assets/aa49a956-f1ae-49ce-a6b9-9f82d48f4db6" />
 
 
-### 5. Een container verwijderen
+### 4. Een container verwijderen
 
-<img width="1920" height="1117" alt="image" src="https://github.com/user-attachments/assets/2e2483c1-a3c4-48f9-ac33-38d0e7a3f6ab" />
+<img width="1700" height="1117" alt="image" src="https://github.com/user-attachments/assets/2e2483c1-a3c4-48f9-ac33-38d0e7a3f6ab" />
 
 
 **docker rm container-id**
@@ -148,7 +134,7 @@ Voorbeeld:
 "docker rm -f mijn-website" (forceert het verwijderen, ook als die nog draait)
 
 
-### 6. Alle images bekijken
+### 5. Alle images bekijken
 
 **docker images**
 
