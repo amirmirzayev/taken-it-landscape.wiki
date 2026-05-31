@@ -82,9 +82,9 @@ Stap 8: Aanpassingen maken
 1. Pas kleuren en lettertypes aan
 1. Klik op Publish om de wijzigingen op te slaan. 
 
-En extra: bij de contactknoppen van e-mail — kan jij mailto:uwemail@mail.com schrijven zodat als iemand op je e-mail klikt, hij automatisch een e-mail kan sturen via zijn lokale e-mail app. 
+Extra tip: bij de e-mail knop kan je mailto:uwemail@mail.com invullen. Als iemand erop klikt, opent zijn e-mail app automatisch met jouw e-mailadres al ingevuld.
 
-Zelfde voor gsm — dan wordt er met 1 klik naar jou gebeld.  
+Zelfde voor gsm: vul tel:+32xxxxxxxxx in bij de telefoon knop. Dan kan iemand met 1 klik naar jou bellen.
 
 
 Stap 9: Resultaat bekijken
