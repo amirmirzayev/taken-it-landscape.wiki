@@ -39,10 +39,25 @@ Stap 2: Open Visual Studio Code
 Open de map dat we gemaakt hadden. 
 
 Stap 3: Docker Compose bestand aanmaken
-Maak een bestand docker-compose.yml aan, en plak volgende [inhoud](https://docs.google.com/document/d/1goR84elNBNFM9CErY-4K5K6Mf7R4JN6atQHf0kc5V30/edit?usp=sharing)
+Maak een bestand docker-compose.yml aan, en plak volgende [inhoud](https://docs.google.com/document/d/1goR84elNBNFM9CErY-4K5K6Mf7R4JN6atQHf0kc5V30/edit?usp=sharing) en sla die bestan op. (Ctrl+S) of (cmd+s(op Mac)
 
 
-Stap 4: 
+Stap 4: Docker containers opstarten
+Doe de terminal open (zoals op video) . En plak deze code in: "docker compose up -d".
+
+Wacht even tot alles is opgestart. Je kan controleren of de containers draaien met:
+"docker compose ps"
+
+Stap 5: WordPress installeren via de browser
+
+1. Open je browser en ga naar http://localhost:8080 <br>
+2. Kies je taal (Nederlands)<br>
+3. Vul de gevraagde gegevens in:<br>
+4. Gebruikersnaam: kies een gebruikersnaam<br>
+5. Wachtwoord: kies een wachtwoord<br>
+6. E-mailadres: jouw e-mail<br>
+7. Klik op WordPress installeren<br>
+8. Log in met je gekozen gebruikersnaam en wachtwoord<br>
 
 
 # Screenshot van het eindresultaat.
