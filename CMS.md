@@ -32,6 +32,17 @@ In het begin was WordPress gemaakt voor blogs. Maar nu mensen gebruiken het voor
 # Opstart-instructies
 [Opstart-instructie](https://youtu.be/4Me4yW8xE3c)
 ## Stap-voor-stap handleiding 
+Stap 1: Projectmap aanmaken
+Open uw bureaublad en maak een folder.
+
+Stap 2: Open Visual Studio Code
+Open de map dat we gemaakt hadden. 
+
+Stap 3: Docker Compose bestand aanmaken
+Maak een bestand docker-compose.yml aan, en plak volgende [inhoud](https://docs.google.com/document/d/1goR84elNBNFM9CErY-4K5K6Mf7R4JN6atQHf0kc5V30/edit?usp=sharing)
+
+
+Stap 4: 
 
 
 # Screenshot van het eindresultaat.
