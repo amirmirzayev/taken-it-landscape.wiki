@@ -205,34 +205,4 @@ Dit wordt gebruikt voor projecten waar meerdere services samenwerken. Bijvoorbee
 ## Voorbeeld van een DockerCompose
 <img width="1728" height="1117" alt="Screenshot 2026-05-31 at 11 11 41" src="https://github.com/user-attachments/assets/65c970ce-ea2e-4f37-bd44-57563cd40c57" />
 
-
-services:
-
-  wordpress:
-    image: wordpress
-    restart: always
-    ports:
-      - 8080:80
-    environment:
-      WORDPRESS_DB_HOST: db
-      WORDPRESS_DB_USER: exampleuser
-      WORDPRESS_DB_PASSWORD: examplepass
-      WORDPRESS_DB_NAME: exampledb
-    volumes:
-      - wordpress:/var/www/html
-      - ./uploads.ini:/usr/local/etc/php/conf.d/uploads.ini
-
-  db:
-    image: mysql:8.0
-    restart: always
-    environment:
-      MYSQL_DATABASE: exampledb
-      MYSQL_USER: exampleuser
-      MYSQL_PASSWORD: examplepass
-      MYSQL_RANDOM_ROOT_PASSWORD: '1'
-    volumes:
-      - db:/var/lib/mysql
-
-volumes:
-  wordpress:
-  db: 
+[docker-compose.yml](https://github.com/user-attachments/files/28434746/docker-compose.yml)
