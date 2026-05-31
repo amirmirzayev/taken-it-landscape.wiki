@@ -129,7 +129,9 @@ Dit start een nginx webserver op de achtergrond, bereikbaar op localhost:8080.
 Stopt een draaiende container. Je kan de container-naam of het container-ID gebruiken (die je ziet met docker ps).
 
 Voorbeeld:
-"docker stop mijn-website"
+"docker stop container-id"
+
+<img width="1728" height="1117" alt="image" src="https://github.com/user-attachments/assets/aa49a956-f1ae-49ce-a6b9-9f82d48f4db6" />
 
 
 ### 5. Een container verwijderen
