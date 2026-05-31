@@ -131,12 +131,15 @@ Stopt een draaiende container. Je kan de container-naam of het container-ID gebr
 Voorbeeld:
 "docker stop container-id"
 
-<img width="1728" height="1117" alt="image" src="https://github.com/user-attachments/assets/aa49a956-f1ae-49ce-a6b9-9f82d48f4db6" />
+<img width="1920" height="1117" alt="image" src="https://github.com/user-attachments/assets/aa49a956-f1ae-49ce-a6b9-9f82d48f4db6" />
 
 
 ### 5. Een container verwijderen
 
-**docker rm container-naam**
+<img width="1920" height="1117" alt="image" src="https://github.com/user-attachments/assets/2e2483c1-a3c4-48f9-ac33-38d0e7a3f6ab" />
+
+
+**docker rm container-id**
 
 Verwijdert een container volledig. De container moet eerst gestopt zijn voordat je die kan verwijderen. Wil je een draaiende container forceren om te stoppen en te verwijderen? Dan gebruik je de optie "-f".
 
